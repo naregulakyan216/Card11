@@ -1,0 +1,121 @@
+.work1{
+    width: 464px;
+    height: 240px;
+    font-size: 64px;
+    line-height: 80px;
+    letter-spacing: 0%;
+    color: #363031;
+}
+.work2{
+    width: 412px;
+    height: 128px;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #363031;
+}
+.work3{
+    padding: 32px;
+}
+.work4{
+    width: 179px;
+    height: 66px;
+    border-radius: 36px;
+    gap: 10px;
+    padding-left:48px ;
+    padding-bottom:24px ;
+    padding-right:48px ;
+    padding-top: 24px;
+    background-color: #A36A4F;
+    font-size: 24px;
+    line-height: 18px;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+}
+.work5{
+    display: flex;
+    gap: 150px;
+}
+.work6{
+    width: 440px;
+    height: 440px;
+    top: 64px;
+    left: 730px;
+    border-radius: 100%;
+}
+.work7{
+    width: 312px;
+    height: 312px;
+    top: 100px;
+    right: 200px;
+    border-radius: 100%;
+    position: relative;
+}
+.work8{
+    width: 878px;
+    height: 188px;
+    border-radius: 80px;
+    padding-left:96px ;
+    padding-bottom:24px ;
+    padding-right:96px ;
+    padding-top: 24px;
+    gap: 8px;
+    background-color: #ECDAC4;
+    margin-left: 300px;
+    position: relative;
+    top: 100px;
+}
+.work9{
+    display: flex;
+    gap: 150px;
+    margin-left: 50px;
+}
+.work10{
+    width: 36px;
+    height: 36px;
+    margin-left: 30px;
+}
+.work11{
+    width: 74px;
+    height: 48px;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #363031;
+     margin-left: 30px;
+}
+.work12{
+    width: 170px;
+    height: 48px;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #363031;
+}
+.work13{
+    flex-direction: column;
+    padding: 4px;
+}
+.work14{
+    width: 1600px;
+    height: 472px;
+    top: 809px;
+    background-color: #363032;
+}
+.work15{
+    width: 186px;
+    height: 246px;
+    border-radius: 16px;
+
+}
+.work16{
+    width: 168px;
+    height: 24px;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+}
+.work17{
+    margin-top: 150px;
+}
